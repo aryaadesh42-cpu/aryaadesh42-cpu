@@ -1,152 +1,679 @@
-# 🚀 YOUR_NAME  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARYA ADESH | Portfolio</title>
 
-<div align="center">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=36&duration=4000&pause=1000&color=F875AA&center=true&vCenter=true&width=700&lines=✨+YOUR_NAME;💻+YOUR_ROLE;🚀+YOUR_SPECIALIZATION;🌟+Open+to+Collaborations!;🎯+YOUR_TAGLINE" />
-</h1>
+body{
+    background:#0b1020;
+    color:white;
+    line-height:1.6;
+}
 
-<div align="center">
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
 
-<a href="YOUR_LINKEDIN_URL">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+header{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    background:linear-gradient(135deg,#0b1020,#121c3b);
+}
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+.hero h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
 
-<a href="mailto:YOUR_EMAIL">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+.hero h2{
+    color:#00d4ff;
+    margin-bottom:20px;
+}
 
-<a href="YOUR_PORTFOLIO_URL">
-  <img src="https://img.shields.io/badge/Portfolio-FF6F00?style=for-the-badge&logo=firefox-browser&logoColor=white" />
-</a>
+.hero p{
+    max-width:700px;
+    margin:auto;
+    color:#ccc;
+    margin-bottom:30px;
+}
 
-</div>
+.btn{
+    display:inline-block;
+    padding:12px 28px;
+    margin:10px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
 
-<br>
+.primary{
+    background:#00d4ff;
+    color:#000;
+}
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile+Views&color=F875AA&style=flat-square" />
+.primary:hover{
+    background:#00b8de;
+}
 
-</div>
+.secondary{
+    border:1px solid #00d4ff;
+    color:#00d4ff;
+}
 
----
+.secondary:hover{
+    background:#00d4ff;
+    color:#000;
+}
 
-## 🎯 About Me
+section{
+    padding:80px 0;
+}
 
-YOUR_SHORT_INTRODUCTION_PARAGRAPH
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:2.2rem;
+}
 
-Example:
-Passionate Full Stack Developer specializing in scalable backend systems.
-Love building efficient applications and exploring AI/ML integration.
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
 
----
+.code-box{
+    background:#121a33;
+    padding:25px;
+    border-radius:15px;
+    overflow:auto;
+    color:#00ff99;
+}
 
-## 🛠️ Tech Stack & Skills
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
 
-### 🔥 Programming Languages
-• Language 1  
-• Language 2  
-• Language 3  
+.skill-card{
+    background:#121a33;
+    padding:25px;
+    border-radius:15px;
+    transition:.3s;
+}
 
-### 🚀 Backend
-• Framework 1  
-• Framework 2  
-• Framework 3  
+.skill-card:hover{
+    transform:translateY(-5px);
+}
 
-### 💅 Frontend
-• React / Vue / Angular  
-• HTML / CSS  
-• Tailwind / Bootstrap  
+.skill-card h3{
+    color:#00d4ff;
+    margin-bottom:15px;
+}
 
-### 🗄️ Databases
-• PostgreSQL  
-• MySQL  
-• MongoDB  
+.skill-card ul{
+    list-style:none;
+}
 
-### ⚙️ DevOps & Tools
-• Git  
-• Docker  
-• AWS  
-• Linux  
+.skill-card li{
+    margin-bottom:8px;
+}
 
----
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
 
-## 📊 GitHub Stats
+.project-card{
+    background:#121a33;
+    padding:25px;
+    border-radius:15px;
+}
 
-<div align="center">
+.project-card h3{
+    margin-bottom:10px;
+    color:#00d4ff;
+}
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical&hide_border=true" width="48%" />
+.contact{
+    text-align:center;
+}
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=radical&hide_border=true" width="48%" />
+.contact a{
+    color:#00d4ff;
+    text-decoration:none;
+}
 
-</div>
+footer{
+    text-align:center;
+    padding:25px;
+    border-top:1px solid rgba(255,255,255,0.1);
+    color:#aaa;
+}
 
----
+@media(max-width:768px){
+    .hero h1{
+        font-size:2.5rem;
+    }
 
-## 📈 Top Languages
+    .about{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
 
-<div align="center">
+<body>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical&hide_border=true" width="48%" />
+<header>
+    <div class="hero container">
+        <h1>Shivaraju H N</h1>
+        <h2>Full Stack Developer & AI Enthusiast</h2>
 
-</div>
+        <p>
+            Passionate about building AI-powered applications, scalable web
+            solutions, and automation tools that solve real-world problems.
+        </p>
 
----
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="#contact" class="btn secondary">Contact Me</a>
+    </div>
+</header>
 
-## 🏆 Featured Projects
+<section id="about">
+    <div class="container">
+        <h2 class="section-title">About Me</h2>
 
-### 🔹 PROJECT_NAME_1
-**Description:** Short description of your project.  
-**Tech Stack:** Tech1, Tech2, Tech3  
-**GitHub:** https://github.com/YOUR_GITHUB_USERNAME/PROJECT_REPO  
+        <div class="about">
+            <div>
+                <p>
+                    I am a Full Stack Developer focused on creating modern,
+                    scalable, and impactful software solutions. My interests
+                    include AI applications, web development, automation,
+                    cloud technologies, and product engineering.
+                </p>
+            </div>
 
----
+            <div class="code-box">
+<pre>
+class ShivarajuHN:
+    def __init__(self):
+        self.role = "Full Stack Developer"
+        self.focus = [
+            "AI Apps",
+            "Web Development",
+            "Automation"
+        ]
+        self.goal = "Build impactful software"
+</pre>
+            </div>
+        </div>
+    </div>
+</section>
 
-### 🔹 PROJECT_NAME_2
-**Description:** Short description of your project.  
-**Tech Stack:** Tech1, Tech2, Tech3  
-**GitHub:** https://github.com/YOUR_GITHUB_USERNAME/PROJECT_REPO  
+<section id="skills">
+    <div class="container">
+        <h2 class="section-title">Skills</h2>
 
----
+        <div class="skills">
 
-## 📚 Current Goals
+            <div class="skill-card">
+                <h3>Frontend</h3>
+                <ul>
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript</li>
+                    <li>React.js</li>
+                    <li>Vue.js</li>
+                </ul>
+            </div>
 
-- [ ] Goal 1  
-- [ ] Goal 2  
-- [ ] Goal 3  
-- [ ] Certification / Learning  
+            <div class="skill-card">
+                <h3>Backend</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>Node.js</li>
+                    <li>Django</li>
+                    <li>REST APIs</li>
+                </ul>
+            </div>
 
----
+            <div class="skill-card">
+                <h3>Database</h3>
+                <ul>
+                    <li>MySQL</li>
+                    <li>MongoDB</li>
+                    <li>PostgreSQL</li>
+                </ul>
+            </div>
 
-## 🤝 Open to Collaborations
+            <div class="skill-card">
+                <h3>Cloud & DevOps</h3>
+                <ul>
+                    <li>AWS</li>
+                    <li>Azure</li>
+                    <li>Docker</li>
+                    <li>GitHub Actions</li>
+                </ul>
+            </div>
 
-I’m open to working on:
+            <div class="skill-card">
+                <h3>AI & ML</h3>
+                <ul>
+                    <li>TensorFlow</li>
+                    <li>Pandas</li>
+                    <li>NumPy</li>
+                    <li>OpenAI APIs</li>
+                </ul>
+            </div>
 
-• Open Source Projects  
-• AI/ML Projects  
-• Web Applications  
-• Backend Systems  
+        </div>
+    </div>
+</section>
 
----
+<section id="projects">
+    <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
 
-## 📬 Connect With Me
+        <div class="projects">
 
-📧 Email: YOUR_EMAIL  
-🔗 LinkedIn: YOUR_LINKEDIN_URL  
-🌐 Portfolio: YOUR_PORTFOLIO_URL  
+            <div class="project-card">
+                <h3>AI Powered Applications</h3>
+                <p>
+                    Smart applications using modern AI and automation.
+                </p>
+            </div>
 
----
+            <div class="project-card">
+                <h3>Full Stack Web Systems</h3>
+                <p>
+                    End-to-end scalable applications with clean architecture.
+                </p>
+            </div>
 
-<div align="center">
+            <div class="project-card">
+                <h3>Automation Solutions</h3>
+                <p>
+                    Productivity tools and workflow automation projects.
+                </p>
+            </div>
 
-✨ *Thanks for visiting my profile!*  
-🚀 Let’s build something amazing together.
+        </div>
+    </div>
+</section>
 
-</div>
+<section id="contact">
+    <div class="container contact">
+        <h2 class="section-title">Contact</h2>
+
+        <p>Email: yourmail@example.com</p>
+        <p>
+            LinkedIn:
+            <a href="<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shivaraju H N | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#0b1020;
+    color:white;
+    line-height:1.6;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+header{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    background:linear-gradient(135deg,#0b1020,#121c3b);
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.hero h2{
+    color:#00d4ff;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    color:#ccc;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 28px;
+    margin:10px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.primary{
+    background:#00d4ff;
+    color:#000;
+}
+
+.primary:hover{
+    background:#00b8de;
+}
+
+.secondary{
+    border:1px solid #00d4ff;
+    color:#00d4ff;
+}
+
+.secondary:hover{
+    background:#00d4ff;
+    color:#000;
+}
+
+section{
+    padding:80px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:2.2rem;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.code-box{
+    background:#121a33;
+    padding:25px;
+    border-radius:15px;
+    overflow:auto;
+    color:#00ff99;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.skill-card{
+    background:#121a33;
+    padding:25px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.skill-card:hover{
+    transform:translateY(-5px);
+}
+
+.skill-card h3{
+    color:#00d4ff;
+    margin-bottom:15px;
+}
+
+.skill-card ul{
+    list-style:none;
+}
+
+.skill-card li{
+    margin-bottom:8px;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.project-card{
+    background:#121a33;
+    padding:25px;
+    border-radius:15px;
+}
+
+.project-card h3{
+    margin-bottom:10px;
+    color:#00d4ff;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact a{
+    color:#00d4ff;
+    text-decoration:none;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    border-top:1px solid rgba(255,255,255,0.1);
+    color:#aaa;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    .about{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="hero container">
+        <h1>Shivaraju H N</h1>
+        <h2>Full Stack Developer & AI Enthusiast</h2>
+
+        <p>
+            Passionate about building AI-powered applications, scalable web
+            solutions, and automation tools that solve real-world problems.
+        </p>
+
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="#contact" class="btn secondary">Contact Me</a>
+    </div>
+</header>
+
+<section id="about">
+    <div class="container">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about">
+            <div>
+                <p>
+                    I am a Full Stack Developer focused on creating modern,
+                    scalable, and impactful software solutions. My interests
+                    include AI applications, web development, automation,
+                    cloud technologies, and product engineering.
+                </p>
+            </div>
+
+            <div class="code-box">
+<pre>
+class ShivarajuHN:
+    def __init__(self):
+        self.role = "Full Stack Developer"
+        self.focus = [
+            "AI Apps",
+            "Web Development",
+            "Automation"
+        ]
+        self.goal = "Build impactful software"
+</pre>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <div class="container">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills">
+
+            <div class="skill-card">
+                <h3>Frontend</h3>
+                <ul>
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript</li>
+                    <li>React.js</li>
+                    <li>Vue.js</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <h3>Backend</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>Node.js</li>
+                    <li>Django</li>
+                    <li>REST APIs</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <h3>Database</h3>
+                <ul>
+                    <li>MySQL</li>
+                    <li>MongoDB</li>
+                    <li>PostgreSQL</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <h3>Cloud & DevOps</h3>
+                <ul>
+                    <li>AWS</li>
+                    <li>Azure</li>
+                    <li>Docker</li>
+                    <li>GitHub Actions</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <h3>AI & ML</h3>
+                <ul>
+                    <li>TensorFlow</li>
+                    <li>Pandas</li>
+                    <li>NumPy</li>
+                    <li>OpenAI APIs</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+
+        <div class="projects">
+
+            <div class="project-card">
+                <h3>AI Powered Applications</h3>
+                <p>
+                    Smart applications using modern AI and automation.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Full Stack Web Systems</h3>
+                <p>
+                    End-to-end scalable applications with clean architecture.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Automation Solutions</h3>
+                <p>
+                    Productivity tools and workflow automation projects.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="container contact">
+        <h2 class="section-title">Contact</h2>
+
+        <p>Email: yourmail@example.com</p>
+        <p>
+            LinkedIn:
+            <a href="https://linkedin.com/in/arya-adesh-17b6b9245" target="_blank">
+                linkedin.com/in/shivaraju-hn-744823374
+            </a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Shivaraju H N | Portfolio
+</footer>
+
+</body>
+</html>4" target="_blank">
+                linkedin.com/in/shivaraju-hn-744823374
+            </a>
+        </p>
+    </div>
+</section>
+
+<footer>
  
+</footer>
 
-Feb 11 - 1:20 pm
-
+</body>
+</html>
